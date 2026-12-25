@@ -2,7 +2,7 @@
 
 Last updated: 25-12-2026
 
-Seller and contact: [your name or firm], [address], [e-mail]
+Seller and contact: Aravindh K, Chennai, ca.aravindh@gmail.com
 
 Capricorn GST is a browser extension that shows and downloads GST data of the taxpayer who is logged in on the GST portal. It is not made or endorsed by GSTN or the government.
 
@@ -37,7 +37,7 @@ The use of information received by Capricorn GST follows the Chrome Web Store Us
 ## How long it is kept, and how to delete it
 
 - **On your computer:** until you remove a client, clear local data, or remove the extension. Files in Downloads stay until you delete them.
-- **With us:** payment records for [number] years, as tax law needs. Feedback for [number] years. Write to the address above to see, correct or delete what we hold about you.
+- **With us:** payment records for 5 years, as tax law needs. Feedback for 5 years. Write to the address above to see, correct or delete what we hold about you.
 
 ## Changes
 
